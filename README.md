@@ -2,7 +2,7 @@
 
 Student systems programmer, robotics maker, and musician — building user-space macOS hardware drivers, embedded controllers, native desktop utilities, and RC airframes.
 
-**[Portfolio & Project Write-Ups → sukrutmannari.github.io](https://sukrutmannari.github.io)**
+**[Portfolio & Project Write-Ups → sukrutmannari.com](https://sukrutmannari.com)**
 
 ---
 
@@ -15,7 +15,7 @@ Student systems programmer, robotics maker, and musician — building user-space
 | [**Dell-latitude-5300-2-in-1-MacOS-Tahoe**](https://github.com/SukrutMannari/Dell-latitude-5300-2-in-1-MacOS-Tahoe) | `ASL` · `OpenCore` · `ACPI` | OpenCore EFI, custom ACPI patches, USB port mapping, and thermal/power tuning for macOS 26 Tahoe on Whiskey Lake laptops |
 | [**Ev3-Rc**](https://github.com/SukrutMannari/Ev3-Rc) | `Python` · `Bluetooth` · `Robotics` | LEGO MINDSTORMS EV3 RC rover controlled over Bluetooth via a Nintendo Switch Pro Controller, with headlights & custom sound effects |
 | [**Unojoy_Wheel_code**](https://github.com/SukrutMannari/Unojoy_Wheel_code) | `C++` · `Arduino` · `USB HID` | Custom DIY racing wheel and floor pedals using analog potentiometer steering, `INPUT_PULLUP` switches, and UnoJoy firmware |
-| [**Portfolio**](https://github.com/SukrutMannari/Portfolio) | `Astro` · `HTML/CSS` | Engineering logs & write-ups covering RC gliders/planes, Raspberry Pi battle robots, Arduino builds, home automation, and music |
+| [**Portfolio**](https://github.com/SukrutMannari/Portfolio) | `Astro` · `Cloudflare` | Aerospace, robotics, systems, and music write-ups hosted at [sukrutmannari.com](https://sukrutmannari.com) |
 
 ---
 
